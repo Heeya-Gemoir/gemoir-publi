@@ -1,6 +1,62 @@
 {
     titleKo: '개인정보 처리방침',
-    body: `[Privacy is Luxury : 프라이버시는 가장 완벽한 럭셔리입니다]
+    titleEn: 'Privacy Policy',
+    titleJa: 'プライバシーポリシー',
+    bodyEn: `[Privacy is Luxury: Privacy is the most perfect form of luxury.]
+
+Prime Node Co., Ltd. (hereinafter "the Company"), through its Gemoir service, holds the absolute protection of users' most intimate emotions and records from the eyes of others as its foremost value. This policy transparently outlines how your data is rigorously isolated and protected.
+
+Ⅰ. The Absolute On-Device Principle & Information We Collect
+- Diary & Emotional Data: All text and emotional records you create are never transmitted to or collected by external servers. They are encrypted and securely stored exclusively within your own device (smartphone).
+- Device & Service Usage Logs: Limited, anonymized log data may be handled on an exceptional basis solely to resolve critical application crashes and improve service stability.
+
+Ⅱ. AI Crafting Logic & Zero-Logging
+- When communicating with external AI modules to crystallize your emotions into gemstones, your records are transmitted only in the form of anonymized metadata that cannot identify any individual.
+- Upon completion of analysis, this data is permanently erased from server memory (Garbage Collected) and is never stored or reused for any AI training purposes.
+
+Ⅲ. Shielding Your Gaze (Obfuscation)
+We permit no unwanted eyes — not even a fleeting glance. When you switch the app to the background or open your recent application list, Gemoir instantly conceals your records behind a veil, keeping them perfectly hidden from view.
+
+Ⅳ. Data Deletion & Ownership
+All ownership of your records belongs solely to you. The moment you delete the Gemoir app from your device, all diary entries and gemstone data stored on the device are permanently and irrecoverably destroyed.
+
+Ⅴ. Third-Party Infrastructure & Payment Security
+Gemoir makes limited use of infrastructure from verified global platforms (Google Play Store, Apple App Store, etc.) for Master Membership payments and service stability. All payment information processed through these channels is encrypted and managed in accordance with the highest security standards of each store. The Company does not directly access or store users' financial data.
+
+Ⅵ. Protecting Our Youngest Users (Children's Privacy)
+As a high-end sanctuary that handles users' deep and intimate emotions, Gemoir restricts its services to individuals aged 14 and over. The Company does not intentionally collect personal information from children under the age of 14. Should such data be found to have been collected through channels other than on-device, it will be immediately and permanently destroyed.
+
+Ⅶ. Privacy Dedicated Channel (Contact Us)
+Should you have any inquiries regarding your data rights or privacy protection, please do not hesitate to reach out through our dedicated channel at any time.
+- Chief Privacy Officer & Inquiries: primenode.corp@gmail.com`,
+    bodyJa: `[Privacy is Luxury：プライバシーは最高の贅沢です]
+
+株式会社プライムノード（以下「当社」）が提供するGemoir（제모아）は、ユーザーの最も内密な感情と記録を他者の視線から完璧に守ることを最優先の価値としています。本方針は、お客様のデータがいかに厳重に保護されるかを透明性をもってご説明します。
+
+Ⅰ. 完全オンデバイス原則と収集情報
+- 日記・感情データ：ユーザーが作成したすべてのテキストと感情記録は外部サーバーへ一切送信・収集されることなく、ユーザーのデバイス（スマートフォン）内のみに暗号化されて安全に保管されます。
+- デバイス・サービス利用ログ：アプリの重大なクラッシュを解決しサービスの安定性を向上させるため、限定的な匿名化ログデータのみが例外的に取り扱われる場合があります。
+
+Ⅱ. AI精製ロジックとゼロロギング（Zero-Logging）
+- 感情を宝石に結晶化（Crystallization）するために外部AIモジュールと通信する際、ユーザーの記録は個人を特定できない匿名化されたメタデータの形式でのみ送信されます。
+- 該当データは分析完了後、直ちにサーバーメモリから完全に消去（ガベージコレクション）され、いかなるAI学習目的にも保存・再利用されません。
+
+Ⅲ. 視線の遮断（Obfuscation）
+意図しない第三者の視線すら許しません。アプリをバックグラウンドへ切り替えたり最近使用したアプリ一覧を表示したりした際、Gemoirは即座に画面をヴェールで覆い、ユーザーの記録を完璧に隠蔽します。
+
+Ⅳ. データの削除と所有権
+すべての記録の所有権はユーザーにあります。デバイスからGemoirアプリを削除した瞬間、デバイス内に保管されたすべての日記・宝石データは復元不可能な状態で永久に消去されます。
+
+Ⅴ. サードパーティインフラと決済セキュリティ
+Gemoirはマスターメンバーシップの決済およびサービスの安定性のため、検証済みのグローバルプラットフォーム（Google Play Store、Apple App Storeなど）のインフラを限定的に活用します。この過程で処理されるすべての決済情報は各ストアの最高水準のセキュリティ規格に従い暗号化・管理され、当社はユーザーの金融データに直接アクセスしたり保存したりすることはありません。
+
+Ⅵ. 未成年者の保護（子どものプライバシー）
+Gemoirはユーザーの深く内密な感情を扱うハイエンドな空間として、14歳未満のお子様のご利用を制限しています。当社は14歳未満の子どもの個人情報を意図的に収集しておらず、オンデバイス以外の経路で収集されたことが確認された場合は、即座かつ永久に消去します。
+
+Ⅶ. プライバシー専用窓口（お問い合わせ）
+データの権利やプライバシー保護に関するお問い合わせは、いつでも以下の専用窓口までご連絡ください。
+- プライバシー責任者・お問い合わせ先：primenode.corp@gmail.com`,
+    bodyKo: `[Privacy is Luxury : 프라이버시는 가장 완벽한 럭셔리입니다]
 
 주식회사 프라임노드(이하 '회사')가 서비스하는 제모아(Gemoir)는 사용자의 가장 내밀한 감정과 기록을 타인의 시선으로부터 완벽하게 보호하는 것을 최우선 가치로 삼습니다. 본 방침은 사용자의 데이터가 어떻게 철저히 격리되고 보호되는지 투명하게 안내합니다.
 
@@ -19,7 +75,7 @@
 모든 기록의 소유권은 사용자에게 있습니다. 기기에서 제모아 앱을 삭제하는 순간, 기기 내부에 보관된 모든 일기와 보석 데이터는 복구 불가능한 상태로 영구 파기됩니다.
 
 Ⅴ. 서드파티(Third-Party) 인프라 및 결제 보안
-제모아는 VVIP 멤버십 결제 및 서비스 안정성을 위해 검증된 글로벌 플랫폼(Google Play Store, Apple App Store 등)의 인프라를 제한적으로 활용합니다. 이 과정에서 처리되는 모든 결제 정보는 각 스토어의 최고 수준 보안 규격에 따라 암호화되어 관리되며, 회사는 사용자의 금융 데이터에 직접 접근하거나 이를 저장하지 않습니다.
+제모아는 마스터 멤버십 결제 및 서비스 안정성을 위해 검증된 글로벌 플랫폼(Google Play Store, Apple App Store 등)의 인프라를 제한적으로 활용합니다. 이 과정에서 처리되는 모든 결제 정보는 각 스토어의 최고 수준 보안 규격에 따라 암호화되어 관리되며, 회사는 사용자의 금융 데이터에 직접 접근하거나 이를 저장하지 않습니다.
 
 Ⅵ. 미성년자의 성역 보호 (어린이 프라이버시)
 제모아는 사용자의 깊고 내밀한 감정을 다루는 하이엔드 공간으로, 만 14세 미만 아동의 서비스 이용을 제한합니다. 회사는 만 14세 미만 아동의 개인정보를 의도적으로 수집하지 않으며, 해당 데이터가 온디바이스 외의 경로로 수집된 것이 확인될 경우 즉각적이고 영구적으로 파기합니다.
