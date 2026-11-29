@@ -30,4 +30,4 @@
 Ⅶ. 프라이버시 전담 채널 (Contact Us)
 사용자의 데이터 주권과 프라이버시 보호에 관한 문의 사항이 있으실 경우, 언제든 아래의 전담 채널로 연락해 주시기 바랍니다.
 
-프라이버시 최고 책임 및 문의: primenode.corp@gmail.com
+프라이버시 최고 책임 및 문의: contact@primenode.co.kr
